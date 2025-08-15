@@ -1,0 +1,280 @@
+/* navbar*/
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* box1 */
+  .box1{
+    height: 50px;
+    width: 100px;
+  }
+  
+  .logo{
+    height: 50px;
+    width: 100%;
+    background-image: url("Capture.PNG");
+    background-size: cover;
+  }
+  
+  /* box2 */
+  .box2{
+    height: 37px;
+    width: 90px;
+    padding-top: 8px;
+  }
+  
+  .fa-solid fa-location-dot{
+    color: white;
+  }
+  .nav-location{
+    color: #ffffff;
+    display: flex;
+    
+  }
+  
+  .nav-diliver{
+    font-size: 12px;
+    color: #cccccc;
+    padding-left: 15px;
+  }
+  
+  .nepal{
+    font-size: 14px;
+    margin-left: 3px;
+    color: white;
+  }
+  /* box3 */
+  .nav-option{
+    color: #0f1111;
+    height: 40px;
+    width: 52px;
+    text-align: center;
+    border: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #e6e6e6;
+  }
+  
+  .box3{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 40px;
+    width: 635px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+  }
+  
+  .box3:hover {
+    border: 2px solid #ff8800;
+    border-radius: 7px;
+  }
+  
+  .nav-input{
+    height: 40px;
+    width: 100%;
+    border: none;
+    padding: 0px;
+    font-size: 15px;
+  }
+  
+  .search-icon{
+    height: 40px;
+    width: 45px;
+    background-color:orange;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .ico{
+    color:black;
+    font-size: 14px;
+    align-self: center;
+  }
+  
+  /* box4 */
+  
+  .box4{
+    height: 33px;
+    width: 40px;
+    display: flex;
+    justify-content: bottom;
+  }
+  
+  .language{
+    display: inline-block;
+  }
+  
+  .flag{
+    height: 17px;
+    width:20px;
+    display: inline-block;
+    background-image: url("Capture2.PNG");
+    background-size: cover;
+    background-color: #0f1111;
+  }
+  /* box5*/
+  .box5{
+    height: 32px;
+    width: 122px;
+    margin-left: 2px;
+    padding: 8px 9px 10px 9px;
+  }
+  
+  .acc-select{
+    display: flex;
+    align-items: center;
+  }
+  
+  /* box6 */
+  .box6{
+    height: 34px;
+    width: 60px;
+    margin-left: 2px;
+    padding: 7px 9px 10px 9px;
+  }
+  
+  /* box7 */
+  .box7{
+    height: 30px;
+    width: 66px;
+    padding: 4px 9px 11px 9px;
+    margin: 0px 11px 0px 2px;
+    display: flex;
+  }
+  
+  .cart-icon{
+    height: 26px;
+    width: 38px;
+    font-size: 30px;
+  }
+  
+  .cart-word{
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 15px;
+  }
+  .cart-word a{
+    text-decoration: none;
+  }
+  
+  .nav2{
+    height: 39px;
+    width: 100%;
+    background-color: #232a30;
+    display: flex;
+  }
+  
+  .nav-box1{
+    height: 16px;
+    width: 60px;
+    padding: 8px 9px;
+    display: flex
+  }
+  
+  .list{
+    height: 14px;
+    width: 17px;
+    margin-left: 2px;
+  }
+  
+  .all{
+    margin-left: 5px;
+  }
+  
+  /* footer */
+  .footer-panel1{
+    height: 35px;
+    background-color: #2e3e52;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+  .footer-panel1 a{
+    font-size: 14px;
+    font-family: arial;
+    text-decoration: none;
+  }
+  .footer-panel1:hover {
+    background-color:  #434d56;
+  }
+  
+  /* footer-panel2 */
+  
+  .footer-panel2{ 
+    height: 280px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+  }
+  .item-container{ 
+    list-style-type: none;
+    align-self: flex-start;
+    margin-top: 30px;
+  }
+  .items{ 
+    font-size: 12px;
+    color: #dddddd;
+    text-decoration: none;
+    margin-right: 10px;
+    line-height: 26px;
+  }
+  .items:hover{
+    text-decoration: underline;
+  }
+  /* footer-panel3 */
+  
+  .footer-panel3{
+    height: 70px;
+    background-color: #232f3e;
+    border-top: 0.5px solid #cccccc;
+  }
+  
+  .inner-footer3{
+    height: 60px;
+    width: 442px;
+    margin: 5px 0px 5px 448px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo2{ 
+    height: 62px;
+    width: 120px;
+    background-image: url(Capture3.PNG);
+    background-size: cover;
+  }
+  
+  .last-footer{
+    border: 1px solid #cccccc;
+    border-radius: 2px;
+    height: 23px;
+    width: 90px;
+    font-size: 11px;
+    text-align: start;
+    color: #cccccc;
+    padding-top: 10px;
+    padding-left: 2px;
+  }
+  .last-footer i span{
+    color: #cccccc;
+    font-size: 11px;
+  }
+  .footer-panel4{
+    height: 60px;
+    background-color: #131a22;
+    color: #cccccc;
+    font-size: 13px;
+    text-align: center;
+    padding-top: 15px;
+    width:100%;
+  }
